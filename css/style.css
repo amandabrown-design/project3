@@ -9,9 +9,19 @@ body {
   font-family: "Montserrat"; 
 }
 
+main {
+  flex: 1 ; 
+  width: 600px ; 
+}
+
 figure img {
   width: 100% ; 
   height: auto ; 
+}
+
+#projects { 
+  display:grid ; 
+  grid-template-columns: 1fr , 1fr ; 
 }
 
 h1 h2 {
